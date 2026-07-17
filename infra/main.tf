@@ -9,7 +9,7 @@ terraform {
   }
 }
 
-provider     "local"      {}
+provider "local" {}
 
 resource "local_file" "website_file" {
   filename = "../site/index.html"
