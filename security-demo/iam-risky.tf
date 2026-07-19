@@ -6,8 +6,8 @@ resource "aws_iam_policy" "risky_policy" {
     Statement = [
       {
         Effect   = "Allow"
-        Action   = "*"
-        Resource = "*"
+        Action   = ["s3:GetObject"]
+        Resource = "arn:aws:s3:::my-portfolio-bucket/*"
       }
     ]
   })
