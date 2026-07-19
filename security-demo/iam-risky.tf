@@ -1,0 +1,14 @@
+resource "aws_iam_policy" "risky_policy" {
+  name = "risky-policy-demo"
+
+  policy = jsonencode({
+    Version = "2012-10-17"
+    Statement = [
+      {
+        Effect   = "Allow"
+        Action   = "*"
+        Resource = "*"
+      }
+    ]
+  })
+}

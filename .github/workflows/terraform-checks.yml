@@ -32,3 +32,9 @@ jobs:
 
       - name: Terraform validate
         run: terraform validate
+
+      - name: Checkov security scan
+        uses: bridgecrewio/checkov-action@master
+        with:
+          directory: .
+          framework: terraform
