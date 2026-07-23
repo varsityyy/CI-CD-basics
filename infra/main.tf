@@ -21,8 +21,8 @@ resource "local_file" "website_file" {
     <title>Jamal AWS DevOps Demo</title>
   </head>
   <body>
-    <h1>Hello from Terraform - changed</h1>
-    <p>This file was created using Terraform.</p>
+    <h1>${var.page_heading}</h1>
+    <p>${var.page_paragraph}</p>
   </body>
 </html>
 EOT
